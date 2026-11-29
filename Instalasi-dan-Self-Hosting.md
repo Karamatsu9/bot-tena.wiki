@@ -20,6 +20,6 @@ Panduan ini menjelaskan langkah menjalankan **TEN A '26 Discord Bot** di server 
 
 ## 3. Instalasi Proyek
 ```bash
-git clone <url-repository-kamu>
+git clone https://github.com/Karamatsu9/bot-ten-a-26
 cd ten-a-bot-discord
 npm install
