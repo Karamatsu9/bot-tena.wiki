@@ -24,7 +24,9 @@
 
 ## 6. Private Room System (`/create-private-channel`)
 - Membuat channel teks privat sementara dengan role terisolasi (`private-room-[number]`).
+- Mendukung undangan member **tanpa batas jumlah** melalui opsi `members` (mention `@user1 @user2 ...` atau ID user sekaligus), dropdown pemilihan member setelah command dijalankan (maksimal 25 per batch, dapat diulang terus), serta tombol **➕ Undang Member** di dalam channel.
 - Penghapusan room menggunakan `/delete-private-channel` dilengkapi jeda 10 detik dan tombol pembatalan.
+- Pengaturan kategori default private channel dapat diatur oleh Moderator/Admin melalui `/set-private-category`.
 
 ## 7. Hybrid Meme Fetcher (`/meme` & `[prefix]meme`)
 - Menggabungkan 12 subreddit SFW dengan daftar akun X pilihan di `config/xMemeAccounts.json` (dapat diedit tanpa restart bot).
