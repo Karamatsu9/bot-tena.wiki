@@ -31,3 +31,17 @@
 ## 7. Hybrid Meme Fetcher (`/meme` & `[prefix]meme`)
 - Menggabungkan 12 subreddit SFW dengan daftar akun X pilihan di `config/xMemeAccounts.json` (dapat diedit tanpa restart bot).
 - Mendukung command spesifik seperti `!meme x`, `!meme @HumansNoContext`, dan `!meme ProgrammerHumor`.
+
+## 8. TempVoice — Join-to-Create Voice Channel (`/tempvoice` & `[prefix]tv`)
+- Moderator/Admin dapat membuat **Voice Hub** menggunakan `/tempvoice setup nama:<nama> [kategori:<kategori>]` atau `[prefix]tv setup <nama> [| <nama/ID kategori>]` (dan menonaktifkannya dengan `unset`). Pelacakan hub memakai **Channel ID**, sehingga nama maupun kategori hub dapat diubah kapan saja tanpa merusak fungsi.
+- Saat member bergabung ke Voice Hub, bot otomatis membuat voice channel pribadi dan memindahkan member ke sana dengan kontrol penuh.
+- **Konfigurasi Member** *(berlaku untuk Slash `/tempvoice` maupun Prefix `[prefix]tempvoice` / `[prefix]tv`)*:
+  - `rename <nama_baru>` — Mengganti nama custom voice channel.
+  - `limit <0-99>` — Mengatur batas jumlah member (`0` = tanpa batas).
+  - `public` — Membuka voice channel untuk semua member (otomatis menghapus role private jika ada).
+  - `private [@user1 @user2 ...]` — Mengunci voice channel menggunakan role `tempvoice-[number]` dan langsung mengundang member tanpa batas jumlah.
+  - `invite [@user1 @user2 ...]` *(alias: `add`)* — Menambah member ke private voice **tanpa batas jumlah** (via mention/ID maupun dropdown interaktif 25 member per batch yang dapat diulang).
+  - `remove <@user1 @user2 ...>` *(alias: `kick`)* — Mencabut akses role dan mengeluarkan member dari voice channel.
+  - `delete` — Menghapus custom voice channel beserta role dan datanya.
+  - `info` *(alias: `status`)* — Melihat status Voice Hub dan TempVoice aktif.
+- **Auto-Cleanup 10 Menit:** Custom voice channel yang kosong selama **10 menit** akan otomatis dihapus beserta data dan role privatnya.

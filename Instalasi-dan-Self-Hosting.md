@@ -19,7 +19,7 @@ Panduan ini menjelaskan langkah menjalankan **TEN A '26 Discord Bot** di server 
 3. Masuk ke menu **General Information** dan salin **Application ID** (`CLIENT_ID`).
 4. Masuk ke menu **OAuth2 → URL Generator** untuk membuat link undangan bot:
    - Centang **Scopes**: `bot` dan `applications.commands`.
-   - Centang **Bot Permissions**: `View Channels`, `Send Messages`, `Send Messages in Threads`, `Embed Links`, `Attach Files`, `Read Message History`, `Add Reactions`, `Manage Roles`, dan `Manage Channels`.
+   - Centang **Bot Permissions**: `View Channels`, `Send Messages`, `Send Messages in Threads`, `Embed Links`, `Attach Files`, `Read Message History`, `Add Reactions`, `Manage Roles`, `Manage Channels`, dan `Move Members`.
 
 ## 3. Clone Repository & Install Dependencies
 ```bash

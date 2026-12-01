@@ -7,7 +7,7 @@
 - **[Instalasi & Self-Hosting](Instalasi-dan-Self-Hosting)** — Langkah menyiapkan aplikasi di Discord Developer Portal, konfigurasi `.env`, dan menjalankan bot.
 - **[Manajemen Role (Auto-Role & Reaction Role)](Manajemen-Role)** — Panduan pemberian role otomatis saat member bergabung maupun melalui *emoji reaction*.
 - **[WhatsApp Community Bridge](WhatsApp-Community-Bridge)** — Cara menautkan akun WhatsApp per server untuk meneruskan pengumuman resmi komunitas ke Discord.
-- **[Panduan Fitur & Command](Panduan-Fitur-dan-Command)** — Dokumentasi lengkap asisten Google Gemini AI, Reminder WIB, Kotak Saran Privat, Auto-Respond, Welcome Message, Private Room, dan Hybrid Meme Fetcher.
+- **[Panduan Fitur & Command](Panduan-Fitur-dan-Command)** — Dokumentasi lengkap asisten Google Gemini AI, Reminder WIB, Kotak Saran Privat, Auto-Respond, Welcome Message, Private Room, TempVoice, dan Hybrid Meme Fetcher.
 - **[Troubleshooting & FAQ](Troubleshooting-dan-FAQ)** — Penyelesaian masalah umum terkait permission, hierarki role, Gateway Intents, dan koneksi.
 
 ## 🗂️ Struktur Penyimpanan Data
@@ -22,4 +22,5 @@ Seluruh konfigurasi server disimpan secara lokal dalam format JSON agar tetap pe
 | `data/waConfig.json` | Konfigurasi channel Discord & JID grup Announcements WA per server |
 | `wa_auth/<guildId>/` | Kredensial sesi login WhatsApp terisolasi per server |
 | `data/saranConfig.json` | Pengaturan channel dan mode anonim Kotak Saran Privat |
+| `data/tempvoice.json` | Konfigurasi Voice Hub & daftar TempVoice aktif per server |
 | `config/xMemeAccounts.json` | Daftar akun X (Twitter) pilihan untuk fitur Hybrid Meme Fetcher |
