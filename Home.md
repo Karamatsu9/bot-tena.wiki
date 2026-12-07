@@ -7,6 +7,7 @@
 - **[Instalasi & Self-Hosting](Instalasi-dan-Self-Hosting)** — Langkah menyiapkan aplikasi di Discord Developer Portal, konfigurasi `.env`, dan menjalankan bot.
 - **[Manajemen Role (Auto-Role & Reaction Role)](Manajemen-Role)** — Panduan pemberian role otomatis saat member bergabung maupun melalui *emoji reaction*.
 - **[WhatsApp Community Bridge](WhatsApp-Community-Bridge)** — Cara menautkan akun WhatsApp per server untuk meneruskan pengumuman resmi komunitas ke Discord.
+- **[Pemutar Musik (Spotify, YouTube & Party Mode)](Pemutar-Musik)** — Panduan memutar musik dari link Spotify/YouTube/YouTube Music, pencarian judul, antrean per-user, dan Party Mode.
 - **[Panduan Fitur & Command](Panduan-Fitur-dan-Command)** — Dokumentasi lengkap asisten Google Gemini AI, Reminder WIB, Kotak Saran Privat, Auto-Respond, Welcome Message, Private Room, TempVoice, dan Hybrid Meme Fetcher.
 - **[Troubleshooting & FAQ](Troubleshooting-dan-FAQ)** — Penyelesaian masalah umum terkait permission, hierarki role, Gateway Intents, dan koneksi.
 
