@@ -1,6 +1,6 @@
 # 🎵 Pemutar Musik (Spotify, YouTube & Party Mode)
 
-Bot secara otomatis mendeteksi voice channel tempat pengguna berada, masuk ke channel tersebut, dan memutar lagu dari berbagai sumber.
+Bot secara otomatis mendeteksi voice channel tempat pengguna berada, masuk ke channel tersebut, dan memutar lagu menggunakan node **Lavalink v4** (`shoukaku` & `kazagumo`) sehingga sangat ringan untuk hosting container ber-RAM kecil.
 
 ## 🌐 Sumber yang Didukung
 
@@ -53,7 +53,14 @@ Jika ingin berbagi satu antrean bersama teman tertentu, aktifkan **Party Mode**:
 | `/music party list` | `!party list` | Melihat host dan daftar anggota Party Mode |
 | `/music party stop` | `!party stop` | Menghentikan Party Mode dan kembali ke antrean per-user |
 
-## ⚙️ Persyaratan Izin & Catatan Hosting
+## ⚙️ Persyaratan Izin & Konfigurasi Lavalink
 
 - Pastikan bot memiliki izin **Connect**, **Speak**, dan **View Channels** pada voice channel terkait.
-- Jika bot di-host di server/container dan YouTube membatasi permintaan dengan pesan *bot check*, tambahkan cookie YouTube ke file `.env` pada variabel `YOUTUBE_COOKIE=...`.
+- Tambahkan konfigurasi node **Lavalink v4** ke file `.env`:
+  ```env
+  LAVALINK_HOST=host-lavalink-v4
+  LAVALINK_PORT=443
+  LAVALINK_PASSWORD=password-node
+  LAVALINK_SECURE=true
+  ```
+- Jika port node tidak menggunakan SSL (misalnya `2333` atau `80`), ubah `LAVALINK_SECURE=false`.
